@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "baseUrl": "https://fantasyxxj.github.io/tsubu/delta/v1",
+  "wordsSha256": "5cea23ec41ba9ca97f2fcd390d136226cb0f84c2c04f939e1fdb44da1a54799f",
+  "words": [
+    {
+      "id": "n3_1762",
+      "audio": [
+        {
+          "path": "words/n3_1762.m4a",
+          "sha256": "605a00e5dfdb07b50a8d5c59248a78230dd9e61e112540345917ffe71f9725ca"
+        },
+        {
+          "path": "ex/n3_1762.m4a",
+          "sha256": "3b77e51b6cfdabf8f34f6f54e004c9fa181029a13e3f1682e3bbf2762297f27c"
+        }
+      ]
+    },
+    {
+      "id": "n3_1763",
+      "audio": [
+        {
+          "path": "words/n3_1763.m4a",
+          "sha256": "10316a31881be8e94f20233b08bdcd8436bd298c38c8644af7240ab74f21f8d5"
+        },
+        {
+          "path": "ex/n3_1763.m4a",
+          "sha256": "77d8c821d11a975d7214f6678e279e57f96caae3c409883872033de56a351596"
+        }
+      ]
+    },
+    {
+      "id": "n3_1764",
+      "audio": [
+        {
+          "path": "words/n3_1764.m4a",
+          "sha256": "5adec840cc663219d0504cd0c131695e27a4e90cb751e071bdf8916741436b62"
+        },
+        {
+          "path": "ex/n3_1764.m4a",
+          "sha256": "7f80212db81f7c8b7c4ae7f9a4fd44b8ec42d7051e207890094ff04e0d212361"
+        }
+      ]
+    }
+  ]
+}
